@@ -89,8 +89,8 @@ export class ContractValidation {
 
   static readonly VALIDASI: ZodType = z.object({
     idSengketa: numberInput,
-    jumlah: numberInput,
-    skpd: z.array(z.string()).min(1, { message: "At least one SKPD item is required" }),
+    jumlah: numberInput.optional(),
+    skpd: z.array(z.string()).optional(),
   });
 
   static readonly SIDANG_AWAL: ZodType = z.object({

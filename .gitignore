@@ -7,3 +7,4 @@ ipfs/volumes/cluster/ipfs-cluster2
 ipfs/volumes/node/data1
 ipfs/volumes/node/data2
 app.log
+.DS_Store

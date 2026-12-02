@@ -11,14 +11,9 @@ const adminPrivateKey = process.env.ADMIN_PRIVATE_KEY;
 const panteraPrivateKey = process.env.PANTERA_PRIVATE_KEY;
 const majelisPrivateKey = process.env.MAJELIS_PRIVATE_KEY;
 const polygonRpc = process.env.POLYGON_MAINNET_RPC;
-const smartContractAddress = process.env.SMART_CONTRACT_ADDRESS;
 
 if (!adminPrivateKey || !panteraPrivateKey || !majelisPrivateKey || !polygonRpc) {
   throw new Error("One or more private keys or RPC URL are missing in environment variables");
-}
-
-if (!smartContractAddress) {
-  throw new Error("SMART_CONTRACT_ADDRESS is missing in environment variables");
 }
 
 // Format private keys correctly - ensure they are valid hex strings with 0x prefix
@@ -84,4 +79,4 @@ function getAbi() {
 }
 
 export const sengketAbi = getAbi();
-export const sengketaContractAddress = smartContractAddress;
+export const sengketaContractAddress = process.env.SMART_CONTRACT_ADDRESS;
