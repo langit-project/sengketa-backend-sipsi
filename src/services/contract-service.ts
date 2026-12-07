@@ -39,8 +39,8 @@ export class ContractService {
       // Validasi request menggunakan ContractValidation.CREATE
       const createRequest = ContractValidation.MENERIMA.parse(request);
 
-      // Memanggil metode `writeContract` dengan argumen yang sesuai
-      const tx = await admin.writeContract({
+      // Memanggil metode `writeContract` dengan wallet panitera (sesuai onlyRole(PANITERA))
+      const tx = await pantera.writeContract({
         address: sengketaContractAddress as Address,
         abi: sengketAbi,
         functionName: "menerimaSengketa",

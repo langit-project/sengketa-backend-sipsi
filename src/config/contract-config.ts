@@ -8,7 +8,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const adminPrivateKey = process.env.ADMIN_PRIVATE_KEY;
-const panteraPrivateKey = process.env.PANTERA_PRIVATE_KEY;
+const panteraPrivateKey = process.env.PANITERA_PRIVATE_KEY || process.env.PANTERA_PRIVATE_KEY;
 const majelisPrivateKey = process.env.MAJELIS_PRIVATE_KEY;
 const polygonRpc = process.env.POLYGON_MAINNET_RPC;
 
@@ -79,4 +79,4 @@ function getAbi() {
 }
 
 export const sengketAbi = getAbi();
-export const sengketaContractAddress = process.env.SMART_CONTRACT_ADDRESS;
+export const sengketaContractAddress = process.env.SMART_CONTRACT_ADDRESS || process.env.CONTRACT_ADDRESS;
