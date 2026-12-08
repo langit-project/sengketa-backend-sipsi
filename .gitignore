@@ -12,3 +12,5 @@ app.log
 .env.prod
 .env.backup
 .env.*.backup
+.env.testing
+.env.testing.*
